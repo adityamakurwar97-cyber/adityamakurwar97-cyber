@@ -13,7 +13,7 @@
 
 ### Data Science | Quantitative Research | Machine Learning
 
-I'm a second-year B.Sc. Data Science student at Symbiosis Skills and Professional University, Pune, exploring the intersection of mathematics, computer science and financial markets.
+I'm a second-year B.Sc. Data Science student  Pune, exploring the intersection of mathematics, computer science and financial markets.
 
 I'm particularly fascinated by how mathematical models, statistical inference and computational systems can help us understand uncertainty, identify market inefficiencies and make better decisions under risk.
 
