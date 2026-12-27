@@ -1,4 +1,4 @@
-# Aditya Makurwar [On action over debate-Meditations]
+Aditya Makurwar [On action over debate-Meditations]
 
 ### Data Science | Quantitative Research | Machine Learning
 
